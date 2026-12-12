@@ -18,3 +18,7 @@
 ## 狀態
 
 v1。第一次試跑的對象是一個約 800 行的 Python MCP server。
+
+## 授權
+
+MIT，見 [LICENSE](LICENSE)。
